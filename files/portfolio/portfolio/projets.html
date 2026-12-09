@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projets – Portfolio Kebe Oumou</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap page">
+<header class="top"><a href="index.html">Accueil</a><a href="bts.html">Le BTS SIO</a><a href="cv.html">Mon CV</a><a href="competences.html">Compétences</a><a href="projets.html" aria-current="page">Projets</a><a href="stage.html">Stage</a><a href="veille.html">Veille</a><a href="contact.html">Contact</a></header>
+<section id="projets">
+<h2>Projets</h2>
+<p class="lead">Mes projets professionnels réalisés en BTS, rédigés comme des missions, et mes projets personnels.</p>
+<h3 style="margin:2rem 0 1rem;font-size:1.5rem;text-shadow:0 3px 0 #3a1166">Projets professionnels (BTS SIO 1)</h3>
+<div class="grid">
+<article class="proj"><h3>Fondation Mallet : rénovation du réseau</h3><p>Remplacer un serveur Windows 2008 obsolète par un domaine Active Directory sécurisé pour une fondation qui accueille des personnes en situation de handicap.</p><dl><dt>Contexte</dt><dd>Projet Mallet, 2025-2026</dd><dt>Réalisé</dt><dd>Audit de l’existant, Windows Server 2025, AD DS, OU, groupes et utilisateurs, intégration d’un poste Windows 11 Pro au domaine, lecteurs réseau par GPO avec droits par service, dossier « Share » limité à 1 Go</dd><dt>Enjeu</dt><dd>Protéger les données médicales confidentielles</dd><dt>Sujet</dt><dd><a href="Sujet_Mallet.pdf" target="_blank" rel="noopener">Voir le sujet (PDF)</a></dd></dl></article>
+<article class="proj"><h3>Mairie de Versailles : GLPI</h3><p>Centraliser le suivi des incidents et l’inventaire du parc informatique, jusque-là gérés par téléphone et messageries.</p><dl><dt>Contexte</dt><dd>Technicien support, mission de mars 2026</dd><dt>Réalisé</dt><dd>Installation de GLPI sur Debian 13 (Apache, MariaDB, PHP), configuration du ticketing et du suivi des délais (SLA, TTO, TTR)</dd><dt>Enjeu</dt><dd>Traçabilité, priorisation des urgences, maîtrise du cycle de vie du parc</dd><dt>Sujet</dt><dd><a href="Sujet_Mairie_GLPI.pdf" target="_blank" rel="noopener">Voir le sujet (PDF)</a></dd></dl></article>
+<article class="proj"><h3>Mairie de Versailles : inventaire automatique et LDAP</h3><p>Remplacer l’inventaire manuel par une remontée automatique et connecter GLPI à l’annuaire Active Directory.</p><dl><dt>Contexte</dt><dd>Missions 6 et 7</dd><dt>Réalisé</dt><dd>Agent GLPI déployé sur un poste client, vérification de la remontée, liaison LDAP et test de connexion avec les comptes de l’AD</dd><dt>Enjeu</dt><dd>Un seul identifiant pour les agents (SSO)</dd><dt>Sujet</dt><dd><a href="Sujet_Mairie_Inventaire_LDAP.pdf" target="_blank" rel="noopener">Voir le sujet (PDF)</a></dd></dl></article>
+<article class="proj"><h3>MADSI : interconnexion de trois sites</h3><p>Concevoir pour une ESN le réseau sécurisé d’un constructeur de réacteurs d’avion, avec les sites de Paris, Saclay et Toulouse.</p><dl><dt>Contexte</dt><dd>Projet MADSI, société fictive JET ENGINE</dd><dt>Réalisé</dt><dd>Trois LAN avec VLAN, un serveur DHCP par VLAN, liaisons WAN entre routeurs, routage dynamique (OSPF ou RIPv2), tests de ping entre sites</dd><dt>Outils</dt><dd>Cisco Packet Tracer ou GNS3</dd><dt>Sujet</dt><dd><a href="Sujet_MADSI.pdf" target="_blank" rel="noopener">Voir le sujet (PDF)</a></dd></dl></article>
+</div>
+<h3 style="margin:2rem 0 1rem;font-size:1.5rem;text-shadow:0 3px 0 #3a1166">Projets professionnels (BTS SIO 2 SLAM)</h3>
+<div class="grid">
+<article class="proj"><h3>Projet JO 2028 : site en PHP</h3><p>Concevoir et préparer le développement d’un site web en PHP autour des Jeux olympiques de 2028.</p><dl><dt>Contexte</dt><dd>Projet E6, BTS SIO 2 SLAM</dd><dt>Réalisé</dt><dd>Cahier des charges, diagrammes UML, maquettes, modèle Merise, base de données, sitemap, suivi du projet avec Trello</dd><dt>Outils</dt><dd>PHP, MySQL, Trello</dd></dl></article>
+<article class="proj"><h3>Ticket’Tournelle : portail d’incidents</h3><p>Créer un portail de déclaration et de suivi d’incidents pour le lycée La Tournelle.</p><dl><dt>Contexte</dt><dd>Atelier de professionnalisation, BTS SIO 2 SLAM</dd><dt>Réalisé</dt><dd>Cahier des charges et présentation de la phase 1 devant les maîtrises d’ouvrage</dd><dt>Enjeu</dt><dd>Suivre les incidents du lycée de façon claire et centralisée</dd></dl></article>
+</div>
+<h3 style="margin:2rem 0 1rem;font-size:1.5rem;text-shadow:0 3px 0 #3a1166">Projets personnels</h3>
+<div class="grid">
+<article class="proj"><h3>Mon portfolio en ligne</h3><p>Un site pour présenter mon parcours, mes projets, mon stage et ma veille technologique.</p><dl><dt>Contexte</dt><dd>Projet personnel</dd><dt>Réalisé</dt><dd>Conception et mise en ligne d’un site en HTML, CSS et JavaScript</dd><dt>Enjeu</dt><dd>Présenter mes compétences de façon claire</dd></dl></article>
+<article class="proj"><h3>Site en ligne de maroquinerie</h3><p>Créer une boutique en ligne pour une marque de maroquinerie (sacs, portefeuilles, ceintures) : présenter les produits, les commander et gérer le catalogue.</p><dl><dt>Contexte</dt><dd>Projet personnel, secteur de la maroquinerie</dd><dt>Idées</dt><dd>Catalogue avec filtres, fiche produit, panier, compte client, espace administrateur</dd><dt>Outils</dt><dd>HTML, CSS, JavaScript, PHP et MySQL / MariaDB (PDO), Git et GitHub</dd><dt>Sécurité</dt><dd>Requêtes préparées contre les injections SQL, protection XSS, mots de passe hachés, sessions sécurisées, HTTPS</dd></dl></article>
+</div>
+</section>
+</div>
+<footer><div class="wrap">Portfolio de Kebe Oumou, BTS SIO option SLAM, 2025-2027.</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
